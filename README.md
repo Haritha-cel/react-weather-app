@@ -1,16 +1,89 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# React Weather App 🌤️
 
-Currently, two official plugins are available:
+A responsive weather application built using React.js and the Open-Meteo API.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Search weather by city name
+- Current temperature
+- Weather conditions and icons
+- Humidity information
+- Wind speed
+- Feels-like temperature
+- Current precipitation
+- Five-day weather forecast
+- Loading and error handling
+- Responsive design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript (ES6+)
+- CSS3
+- Fetch API
+- React Hooks
+- Open-Meteo REST API
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## API Integration
+
+This project uses two Open-Meteo APIs:
+
+1. Geocoding API - Converts city names into geographical coordinates.
+2. Weather Forecast API - Retrieves current weather and daily forecasts.
+
+No API key is required for this non-commercial learning project.
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/react-weather-app.git
+```
+
+Navigate to the project:
+
+```bash
+cd react-weather-app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Concepts Practiced
+
+- React Functional Components
+- Props
+- useState
+- useEffect
+- Async/Await
+- Fetch API
+- REST API Integration
+- Error Handling
+- Conditional Rendering
+- Array map()
+- CSS Grid and Flexbox
+- Responsive Design
+
+## Weather Data Attribution
+
+Weather data provided by
+[Open-Meteo](https://open-meteo.com/).
+
+Weather data is provided under
+[Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+
+## License
+
+MIT
